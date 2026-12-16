@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7F3ED" />
+      <stop offset="100%" stop-color="#B5DDCB" />
+    </linearGradient>
+    <linearGradient id="cardGlass" x1="250" y1="90" x2="950" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#F1FAF5" stop-opacity="0.54" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34866B" />
+      <stop offset="100%" stop-color="#193B30" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)" />
+  <circle cx="190" cy="130" r="210" fill="#34866B" fill-opacity="0.12" />
+  <circle cx="1040" cy="510" r="240" fill="#34866B" fill-opacity="0.15" />
+  <rect x="200" y="95" width="800" height="440" rx="40" fill="url(#cardGlass)" stroke="#C3DED0" stroke-width="2" />
+  <circle cx="600" cy="215" r="58" fill="url(#accent)" />
+  <text x="600" y="232" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="40" font-weight="700" fill="#E7F3ED">VC</text>
+  <text x="600" y="330" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" fill="#193B30">Vicky Chaubey</text>
+  <text x="600" y="382" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#34866B">Full Stack Developer</text>
+  <text x="600" y="432" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="400" fill="#648277">Building ideas into reality. · Connect With Me</text>
+</svg>
